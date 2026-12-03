@@ -5,7 +5,7 @@ services:
     image: "${CCD_CASE_DOCUMENT_AM_API_USE_LOCAL-hmctsprod.azurecr.io/}ccd/case-document-am-api:${CCD_CASE_DOCUMENT_AM_API_TAG:-latest}"
     environment:
       CASE_DOCUMENT_AM_API_S2S_SECRET: "${IDAM_KEY_CASE_DOCUMENT}"
-      CASE_DOCUMENT_S2S_AUTHORISED_SERVICES: ccd_case_document_am_api,ccd_gw,xui_webapp,ccd_data,bulk_scan_processor,bulk_scan_orchestrator
+      CASE_DOCUMENT_S2S_AUTHORISED_SERVICES: ccd_case_document_am_api,ccd_gw,xui_webapp,ccd_data,bulk_scan_processor,bulk_scan_orchestrator,ccd_case_disposer
       IDAM_API_URL: "${IDAM_INTERNAL_API_BASE_URL:-http://idam:5000}"
       IDAM_OIDC_URL: "${IDAM_INTERNAL_API_BASE_URL:-http://idam:5000}"
       OIDC_ISSUER: ${OIDC_ISSUER:-http://idam:5000/o}

@@ -35,6 +35,7 @@ services:
       ADMINWEB_GET_DICTIONARY_URL: http://ts-translation-service:4650/dictionary
       ADMINWEB_ROLES_WHITELIST : "ccd-import,ccd-import-validate"
       APPINSIGHTS_INSTRUMENTATIONKEY: key
+      SESSION_KEYS: '["testvar", "vartest"]'
     ports:
     - 3100:3100
     depends_on:
